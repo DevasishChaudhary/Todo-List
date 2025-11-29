@@ -1,0 +1,87 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+ body{
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+     height: 100vh; 
+     
+ } 
+
+.todo{ 
+  border: 2px solid black;
+  border-radius: 10px;
+  width: 50vw;
+  background-color: azure;
+
+}
+
+h1{
+  text-align: center;
+}
+
+.outer{
+    background-color: azure;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    border: 1px solid black;
+    background-color: black;
+    
+}
+
+ input {
+  height: 60px;
+  width: 500px;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  border: none;
+  font-size: 20px;
+}
+
+.outer button{
+  height: 60px;
+  width: 70px;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+
+
+}
+
+ol{
+  /* border: 2px solid red; */
+  font-size: 30px;
+  text-align:justify;
+  margin-left: 50px ;
+  
+}
+
+.delBtn{
+  height: 50px;
+  width: 80px;
+  font-size: 20px;
+}
+
+
+.box{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2px;
+    margin: 1px;
+    
+    
+
+}
+
+.btn{
+    width: 50px;
+    height: 50px;
+} 
